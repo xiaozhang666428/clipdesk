@@ -1,0 +1,3 @@
+playwright==1.65.3
+google-api-python-client==2.203.0
+google-auth-oauthlib==1.5.0
