@@ -1,5 +1,7 @@
 # ClipDesk · Windows 本地视频分发工具
 
+[![Windows tests](https://github.com/xiaozhang666428/clipdesk/actions/workflows/windows-tests.yml/badge.svg)](https://github.com/xiaozhang666428/clipdesk/actions/workflows/windows-tests.yml)
+
 从同一个视频创建七个平台的投稿任务。你可以给每个平台单独设置账号、标题、文案、话题和封面。工具按队列顺序打开可见浏览器，遇到登录、验证码、预览和提交环节时等待你操作。YouTube 另有官方 API 私密上传模式。
 
 **当前为 MVP。** 网页自动填写按控件识别情况执行。微信视频号和 YouTube Studio 网页模式提供手动入口。真实账号投稿仍待验证。
@@ -79,7 +81,7 @@
 
 ## 复测
 
-2026-12-06 在 Windows 上分环境验证了 16 个用例，包括 Edge 模拟表单和会话隔离、Google SDK 请求、桌面入队以及取消任务与队列并发处理。首次安装到主窗口显示和仓库的自动化运行仍待验证。测试使用隔离的本地素材和模拟回执。
+2026-12-06，GitHub Actions 的 Windows 工作流完成了依赖准备及 16 项测试，包括 Edge 模拟表单和会话隔离、Google SDK 请求、桌面入队以及取消任务与队列并发处理。测试使用隔离的本地素材和模拟回执。双击启动至实际主窗口的完整流程仍待单独验证。[首次运行记录](https://github.com/xiaozhang666428/clipdesk/actions/runs/47666650613)
 
 在已解压目录的 PowerShell 中运行下面的命令。该命令会执行同样的依赖和浏览器准备步骤，然后运行测试并返回退出状态。仓库中的 Windows 自动化工作流也使用此命令。
 
